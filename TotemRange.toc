@@ -1,0 +1,10 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Totem Range
+## Notes: Shows a dot on each totem's action button when you and your party are in range of its aura.
+## Category: Action Bars
+## Version: 0.1.0
+## DefaultState: enabled
+## SavedVariables: TotemRangeDB
+
+TotemRange.lua

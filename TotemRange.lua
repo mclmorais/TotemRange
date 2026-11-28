@@ -1,0 +1,2 @@
+-- Totem Range: a dot on each totem's action button that shows whether you and your party get its aura.
+-- Not implemented yet.
